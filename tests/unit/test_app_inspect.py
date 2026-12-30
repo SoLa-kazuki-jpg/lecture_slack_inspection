@@ -99,7 +99,7 @@ def test_run_moderation_passes_models_to_detector(mocker):
 
     result = run_moderation(
         client=client,
-        model="gpt-4o-mini",
+        model="amazon.nova-lite-v1:0",
         message_text="hello",
     )
 
